@@ -1,0 +1,407 @@
+/* ===== UNIFIED COLOR PALETTE ===== */
+:root {
+    --primary-color: #5a5a7d;
+    --secondary-color: #7b8aa0;
+    --accent-color: #8b7ec8;
+    --light-bg: #f5f3f9;
+    --card-bg: #ffffff;
+    --border-color: #d4c8e8;
+    --text-primary: #3a3a4a;
+    --text-secondary: #6a6a7a;
+    --success-color: #52a552;
+    --warning-color: #c2495b;
+}
+
+/* ===== GLOBAL STYLES ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', 'Garamond', serif;
+    background: linear-gradient(135deg, #e8d4f8 0%, #d4e4f7 50%, #c8dff0 100%);
+    color: var(--text-primary);
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* ===== PAGE TITLE ===== */
+body > h1 {
+    text-align: center;
+    font-size: 2.8em;
+    color: var(--primary-color);
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    background: rgba(255, 255, 255, 0.97);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(138, 43, 226, 0.1);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #8b7ec8 0%, #6b9bc5 100%);
+    color: white;
+    text-align: center;
+    padding: 50px 30px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.subtitle {
+    font-size: 1.15em;
+    font-style: italic;
+    opacity: 0.95;
+}
+
+main {
+    padding: 40px 30px;
+}
+
+/* ===== GREETING SECTION ===== */
+.greeting {
+    text-align: center;
+    font-size: 1.15em;
+    color: var(--secondary-color);
+    margin-bottom: 40px;
+    font-style: italic;
+    line-height: 1.8;
+    padding: 20px;
+    background: var(--light-bg);
+    border-radius: 10px;
+}
+
+/* ===== CARDS SECTION (Together/Forever) ===== */
+.hearts-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 40px 0;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.heart-card {
+    background: var(--card-bg);
+    border-left: 4px solid var(--accent-color);
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 280px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.heart-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(138, 43, 226, 0.15);
+}
+
+.heart-card h2 {
+    color: var(--accent-color);
+    margin-bottom: 15px;
+    font-size: 1.6em;
+}
+
+.heart-card p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+.divider {
+    font-size: 1.8em;
+    color: var(--accent-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===== GRATITUDE SECTION ===== */
+section:not(.message):not(.question) {
+    max-width: 900px;
+    margin: 40px auto;
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 35px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    color: var(--primary-color);
+    font-size: 1.8em;
+    margin-bottom: 25px;
+    text-align: center;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 15px;
+}
+
+section ul {
+    list-style: none;
+}
+
+section li {
+    padding: 12px 0 12px 30px;
+    position: relative;
+    color: var(--text-primary);
+    font-size: 1.02em;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+section li:last-child {
+    border-bottom: none;
+}
+
+section li:before {
+    content: "♡";
+    position: absolute;
+    left: 0;
+    color: var(--accent-color);
+    font-size: 1.1em;
+}
+
+/* ===== THEN/NOW SECTIONS ===== */
+.then, .now {
+    max-width: 900px;
+    margin: 30px auto;
+    text-align: center;
+    padding: 25px;
+    background: var(--card-bg);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.then h2, .now h2 {
+    color: var(--primary-color);
+    font-size: 1.6em;
+    margin-bottom: 10px;
+}
+
+.then h3, .now h3 {
+    color: var(--text-secondary);
+    font-size: 1.05em;
+    font-style: italic;
+    font-weight: normal;
+}
+
+/* ===== GRATITUDE MESSAGE ===== */
+h4 {
+    max-width: 900px;
+    margin: 35px auto;
+    text-align: center;
+    font-size: 1.1em;
+    color: var(--primary-color);
+    font-style: italic;
+    padding: 20px;
+    background: var(--light-bg);
+    border-radius: 10px;
+    font-weight: normal;
+}
+
+/* ===== QUOTE SECTION ===== */
+.message {
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+    padding: 35px 20px;
+    background: var(--card-bg);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    border-top: 2px dashed var(--border-color);
+    border-bottom: 2px dashed var(--border-color);
+}
+
+.message p {
+    font-size: 1.15em;
+    color: var(--secondary-color);
+    font-style: italic;
+}
+
+/* ===== QUESTION SECTION ===== */
+.question {
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+    background: linear-gradient(135deg, var(--accent-color), var(--secondary-color));
+    color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.question h2 {
+    color: white;
+    font-size: 2.2em;
+    margin-bottom: 30px;
+    border: none;
+    padding-bottom: 0;
+}
+
+button {
+    padding: 14px 32px;
+    margin: 10px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1.05em;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+#yes {
+    background: var(--success-color);
+    color: white;
+}
+
+#yes:hover {
+    background: #468746;
+    transform: scale(1.03);
+}
+
+#no {
+    background: var(--warning-color);
+    color: white;
+}
+
+#no:hover {
+    background: #b23950;
+    transform: scale(1.03);
+}
+
+#message {
+    display: none;
+    margin-top: 25px;
+    font-size: 1.2em;
+    color: #fff9e6;
+    font-weight: bold;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    text-align: center;
+    background: var(--card-bg);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.footer p {
+    font-size: 1em;
+    color: var(--text-secondary);
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.signature {
+    font-size: 1.2em;
+    color: var(--accent-color);
+    font-family: 'Brush Script MT', cursive;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    body > h1 {
+        font-size: 2em;
+    }
+
+    .container {
+        margin: 0 auto 30px;
+    }
+
+    header {
+        padding: 40px 20px;
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
+
+    main {
+        padding: 25px 20px;
+    }
+
+    .hearts-container {
+        flex-direction: column;
+    }
+
+    .heart-card {
+        min-width: 100%;
+    }
+
+    .divider {
+        display: none;
+    }
+
+    section {
+        margin: 30px 10px;
+    }
+
+    .question {
+        margin: 30px 10px;
+    }
+
+    .footer {
+        margin: 30px 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    body > h1 {
+        font-size: 1.6em;
+        margin-bottom: 20px;
+    }
+
+    section, .then, .now, .message, .question, .footer {
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    section h2 {
+        font-size: 1.4em;
+    }
+
+    section li {
+        font-size: 0.95em;
+    }
+
+    .question h2 {
+        font-size: 1.6em;
+    }
+
+    button {
+        padding: 12px 24px;
+        font-size: 0.95em;
+        margin: 8px 5px;
+    }
+}
